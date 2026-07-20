@@ -6,4 +6,4 @@ I do not own, represent, or have any direct affiliation, partnership, or connect
 
 This repository is not intended for commercial use, and I do not claim ownership of any third-party intellectual property referenced in this project.
 
-- Developed in June ‎2025 as the final project for the first semester of third-year college. -
+- Developed in June ‎2025 as the final project for the second semester of third-year college. -
