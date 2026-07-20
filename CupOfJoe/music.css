@@ -1,0 +1,364 @@
+.music-hero {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 32px;
+}
+.music-hero-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.music-hero-title i {
+    font-size: 2.3em;
+    color: #ad7b33;
+}
+.music-hero h1 {
+    font-family: 'Amatic SC', cursive, sans-serif;
+    font-size: 3.6em;
+    color: #ad7b33;
+    letter-spacing: 4px;
+    margin-bottom: 0px;
+}
+.music-hero-desc {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.17em;
+    color: #7a6546;
+    margin: 10px 0 0 0;
+    letter-spacing: 1px;
+}
+
+.music-album-highlight {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 44px;
+    max-width: 950px;
+    margin: 0 auto 38px auto;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 6px 40px #ad7b3333;
+    padding: 36px 44px 36px 44px;
+    flex-wrap: wrap;
+    position: relative;
+    overflow: hidden;
+}
+.album-art {
+    position: relative;
+    flex-shrink: 0;
+}
+.album-art img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 3px solid #ad7b33;
+    background: #ecdcb7;
+    box-shadow: 0 2px 18px #ad7b3340;
+}
+.album-year-bar {
+    position: absolute;
+    bottom: 0; left: 50%;
+    transform: translate(-50%, 50%);
+    background: #ad7b33;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1em;
+    padding: 4px 22px;
+    border-radius: 20px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    box-shadow: 0 2px 8px #ad7b3340;
+}
+.album-details {
+    flex: 1 1 260px;
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.badge-featured {
+    display: inline-block;
+    background: #ffe082;
+    color: #ad7b33;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    padding: 4px 13px 4px 10px;
+    border-radius: 20px;
+    font-size: 0.97em;
+    margin-bottom: 2px;
+    letter-spacing: 1px;
+}
+.badge-featured i {
+    color: #ffc107;
+    margin-right: 6px;
+}
+.album-details h2 {
+    margin: 0;
+    font-family: 'Amatic SC', cursive, sans-serif;
+    font-size: 2.1em;
+    color: #4e2a12;
+    letter-spacing: 2.1px;
+}
+.album-details .album-desc {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.13em;
+    color: #7a6546;
+    margin-bottom: 12px;
+}
+.album-links {
+    margin-bottom: 10px;
+}
+.spotify-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #1db954 80%, #21e065 100%);
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 9px 28px 9px 18px;
+    border-radius: 22px;
+    font-size: 1.1em;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 10px #1db95422;
+    transition: background 0.2s, color 0.2s;
+}
+.spotify-btn i {
+    margin-right: 7px;
+    font-size: 1.1em;
+}
+.spotify-btn:hover { background: #14833b; color: #fff; }
+.album-embed {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 5px;
+    box-shadow: 0 2px 10px #ad7b3320;
+}
+.album-actions {
+    margin-top: 7px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.album-action-btn {
+    display: inline-block;
+    background: #eee;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 7px 18px 7px 11px;
+    border-radius: 16px;
+    font-size: 0.96em;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 6px #ad7b3312;
+    transition: background 0.2s, color 0.2s;
+}
+.album-action-btn i { margin-right: 7px; }
+.album-action-btn:hover { background: #ad7b33; color: #fff; }
+.album-action-btn.apple { background: #222; color: #fff; }
+.album-action-btn.apple:hover { background: #333; color: #fff; }
+
+.playlist-section {
+    max-width: 950px;
+    margin: 0 auto 44px auto;
+}
+.playlist-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+.playlist-header i {
+    color: #ad7b33;
+    font-size: 1.3em;
+}
+.playlist-section h3 {
+    font-family: 'Amatic SC', cursive, sans-serif;
+    color: #ad7b33;
+    font-size: 1.45em;
+    margin: 0;
+    letter-spacing: 1.2px;
+}
+.playlist-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: flex-start;
+}
+.playlist-card {
+    background: #fff9f3ec;
+    border-radius: 15px;
+    box-shadow: 0 2px 14px #b79e6b22;
+    width: 260px;
+    min-height: 118px;
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 11px 14px 11px 11px;
+    transition: box-shadow 0.18s, transform 0.14s;
+}
+.playlist-card:hover { box-shadow: 0 6px 24px #ad7b3355; transform: translateY(-2px) scale(1.018);}
+.playlist-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #ecdcb7;
+    border: 2px solid #e3d3b3;
+    box-shadow: 0 2px 7px #b79e6b33;
+    margin-top: 7px;
+}
+.playlist-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: flex-start;
+}
+.playlist-title {
+    font-family: 'Amatic SC', cursive, sans-serif;
+    font-size: 1.2em;
+    color: #4e2a12;
+    letter-spacing: 1.1px;
+    font-weight: 700;
+}
+.playlist-desc {
+    font-size: 0.96em;
+    color: #7a6546;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 3px;
+}
+.playlist-link {
+    color: #1DB954;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.98em;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 5px;
+    display: inline-block;
+    transition: color 0.2s;
+}
+.playlist-link i { margin-right: 6px;}
+.playlist-link:hover { color: #14833b; text-decoration: underline; }
+
+.modern-discography-section {
+    width: 100%;
+    margin: 40px 0 32px 0;
+    text-align: center;
+}
+.modern-discography-section h2 {
+    font-size: 2em;
+    margin-bottom: 26px;
+    font-family: 'Amatic SC', cursive, sans-serif;
+    color: #ad7b33;
+    letter-spacing: 2px;
+}
+.modern-albums-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px 44px;
+    justify-content: center;
+}
+.modern-album-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px #b79e6b22;
+    width: 210px;
+    min-height: 238px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px 10px 20px 10px;
+    margin-bottom: 13px;
+    transition: box-shadow 0.22s, transform 0.16s;
+    position: relative;
+}
+.modern-album-card:hover {
+    box-shadow: 0 6px 28px #ad7b3355;
+    transform: translateY(-2px) scale(1.027);
+}
+.modern-album-art {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+}
+.modern-album-art img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 11px;
+    background: #ecdcb7;
+    border: 2px solid #e3d3b3;
+    box-shadow: 0 2px 7px #b79e6b33;
+}
+.modern-album-year {
+    position: absolute;
+    left: 50%;
+    bottom: -12px;
+    transform: translate(-50%, 0);
+    background: #ad7b33;
+    color: #fff;
+    font-size: 0.98em;
+    padding: 2px 19px;
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    box-shadow: 0 2px 8px #ad7b3340;
+}
+.modern-album-meta {
+    text-align: center;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 10px;
+}
+.modern-album-meta h4 {
+    font-size: 1.1em;
+    margin: 0 0 2px 0;
+    color: #4e2a12;
+    font-family: 'Amatic SC', cursive, sans-serif;
+}
+.spotify-link {
+    display: inline-block;
+    margin-top: 7px;
+    color: #1DB954;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1em;
+    transition: color 0.2s;
+    font-family: 'Poppins', sans-serif;
+}
+.spotify-link i {
+    margin-right: 5px;
+}
+.spotify-link:hover { color: #14833b; text-decoration: underline; }
+
+@media (max-width: 1080px) {
+    .music-album-highlight {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 4vw 20px 4vw;
+    }
+    .playlist-cards {
+        flex-direction: column;
+        gap: 18px;
+    }
+    .modern-albums-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+    .modern-album-card {
+        width: 96vw;
+        max-width: 340px;
+    }
+}
+@media (max-width: 600px) {
+    .music-hero-title h1 { font-size: 2.1em; }
+    .music-album-highlight { padding: 10px 2vw 10px 2vw; }
+    .playlist-card { width: 98vw; max-width: 320px;}
+    .album-art img, .modern-album-art img { width: 85px; height: 85px; }
+}

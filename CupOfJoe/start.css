@@ -1,0 +1,50 @@
+/* General reset */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+/* First section: Stitched leather cover */
+.top-page {
+    height: 100vh;
+    background: url('pictures/picture.png') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+}
+
+/* Band photo */
+.photo-wrapper {
+    position: absolute;
+    top: 220px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+#bandImage {
+    width: 530px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Second page: next connected background */
+.bottom-page {
+    height: 100vh;
+    background: url('pictures/bc.png') no-repeat center top;
+    background-size: cover;
+    padding: 50px;
+    text-align: center;
+    color: white;
+}
+
+/* Optional overlay text */
+.placeholder-content {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 30px;
+    border-radius: 10px;
+}
